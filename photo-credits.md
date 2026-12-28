@@ -64,6 +64,21 @@ Checked December 3, 2026. Source copy is the Relocating to Burnaby page from the
 
 ## Meet Devin photographs
 
+### headshot-axford.webp
+- Credit: Devin Desaulniers
+- What it shows: Devin Desaulniers in front of the Axford Real Estate logo.
+- Caption on the page: Devin at Axford Real Estate
+
+### devin-event.webp
+- Credit: Devin Desaulniers
+- What it shows: Devin Desaulniers smiling with a plate of food in his hand.
+- Caption on the page: At an event, with a plate in hand
+
+### headshot-bw.webp
+- Credit: Devin Desaulniers
+- What it shows: Black-and-white studio headshot of Devin Desaulniers.
+- Caption on the page: Black-and-white portrait
+
 ### headshot-kitchen.webp
 - Credit: Devin Desaulniers
 - What it shows: Devin Desaulniers in a black shirt, standing in a kitchen.
